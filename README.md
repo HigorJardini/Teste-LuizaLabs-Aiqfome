@@ -115,9 +115,9 @@ The database follows a relational model with the following main entities:
 
 To install the project, follow these steps:
 
-1. Copy the `.env-example` file to `.env` and configure it with your environment-specific settings:
+1. Copy the `.env.example` file to `.env` and configure it with your environment-specific settings:
    ```bash
-   cp .env-example .env
+   cp .env.example .env
    ```
 2. Edit the .env file to set the following variables:
 
@@ -278,9 +278,9 @@ O banco de dados segue um modelo relacional com as seguintes entidades principai
 
 Para instalar o projeto, siga estas etapas:
 
-1. Copie o arquivo `.env-example` para `.env` e configure-o com suas configurações específicas do ambiente:
+1. Copie o arquivo `.env.example` para `.env` e configure-o com suas configurações específicas do ambiente:
    ```bash
-   cp .env-example .env
+   cp .env.example .env
    ```
 2. Edite o arquivo .env para definir as seguintes variáveis:
 
